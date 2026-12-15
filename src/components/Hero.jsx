@@ -13,8 +13,7 @@ export default function Hero({ onOpenDownload }) {
 
             <p className="hero-desc">
               Track your 300–500 internship hours, daily journals, and signed
-              paperwork in one calm, playful pocket app — with Inty cheering
-              every shift along the way.
+              paperwork — with Inty cheering every shift along the way.
             </p>
 
             <div className="hero-ctas">
