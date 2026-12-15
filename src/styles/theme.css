@@ -434,20 +434,6 @@ a {
   justify-content: center;
 }
 
-.hero-mascot-glow {
-  position: absolute;
-  width: 340px;
-  height: 340px;
-  border-radius: 50%;
-  background: radial-gradient(
-    circle,
-    rgba(52, 199, 89, 0.16) 0%,
-    rgba(0, 122, 255, 0.06) 48%,
-    transparent 72%
-  );
-  pointer-events: none;
-}
-
 .hero-mascot-large {
   position: relative;
   z-index: 2;
