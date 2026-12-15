@@ -247,8 +247,8 @@ export default function PhoneSnapshots() {
                             clockPhase === 'working'
                               ? '/assets/inty_working.webp'
                               : clockPhase === 'break'
-                                ? '/assets/inty_coffee_break.gif'
-                                : '/assets/inty_clock_in.gif'
+                                ? '/assets/inty_coffee_break.webp'
+                                : '/assets/inty_clock_in.webp'
                           }
                           alt="Inty clock status"
                           style={{ width: 48, height: 48 }}
@@ -292,17 +292,10 @@ export default function PhoneSnapshots() {
                             clockPhase === 'working'
                               ? '/assets/inty_working.webp'
                               : clockPhase === 'break'
-                                ? '/assets/inty_coffee_break.gif'
-                                : '/assets/inty_clock_in.gif'
+                                ? '/assets/inty_coffee_break.webp'
+                                : '/assets/inty_clock_in.webp'
                           }
                           alt="Inty pose"
-                          className={
-                            clockPhase === 'working'
-                              ? 'anim-work'
-                              : clockPhase === 'break'
-                                ? 'anim-coffee'
-                                : ''
-                          }
                           style={{
                             width: 96,
                             height: 96,
@@ -571,7 +564,7 @@ export default function PhoneSnapshots() {
                         }}
                       >
                         <img
-                          src="/assets/inty_paperworks.gif"
+                          src="/assets/inty_paperworks.webp"
                           alt="Inty paperworks"
                           style={{ width: 48, height: 48 }}
                         />
