@@ -48,7 +48,7 @@ export default function StoryStrip() {
 
               <div className="widget-mascot-wrap">
                 <img
-                  src="/assets/inty_clock_in.webp"
+                  src="/assets/inty_clock_in.gif"
                   alt="Inty checking shift timer"
                   className="mascot-perched anim-float-slow"
                 />

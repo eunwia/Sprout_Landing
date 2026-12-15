@@ -248,7 +248,7 @@ export default function PhoneSnapshots() {
                               ? '/assets/inty_working.webp'
                               : clockPhase === 'break'
                                 ? '/assets/inty_coffee_break.gif'
-                                : '/assets/inty_clock_in.webp'
+                                : '/assets/inty_clock_in.gif'
                           }
                           alt="Inty clock status"
                           style={{ width: 48, height: 48 }}
@@ -293,7 +293,7 @@ export default function PhoneSnapshots() {
                               ? '/assets/inty_working.webp'
                               : clockPhase === 'break'
                                 ? '/assets/inty_coffee_break.gif'
-                                : '/assets/inty_clock_in.webp'
+                                : '/assets/inty_clock_in.gif'
                           }
                           alt="Inty pose"
                           className={

@@ -162,7 +162,7 @@ export default function RanksAndStory() {
                         <div className="fp-rank-num">1,240 XP</div>
                         <div className="fp-rank-sub">Rank: Sapling</div>
                       </div>
-                      <img src="/assets/inty_clock_in.webp" alt="" />
+                      <img src="/assets/inty_clock_in.gif" alt="" />
                     </div>
                     <div className="fp-gradient-meter">
                       <span className="fp-meter-knob" />
