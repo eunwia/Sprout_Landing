@@ -356,33 +356,30 @@ a {
   transform: scale(0.95);
 }
 
-/* Hero — Keynote Opening Slide */
+/* Hero — Keynote Split Opening Slide */
 .hero {
-  padding: 72px 0 40px;
-  text-align: center;
+  padding: 64px 0 44px;
 }
 
-.hero-centered {
-  max-width: 780px;
-  margin: 0 auto;
-  display: flex;
-  flex-direction: column;
+.hero-split {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 48px;
   align-items: center;
 }
 
-.hero-mascot-solo {
-  width: 82px;
-  height: 82px;
-  object-fit: contain;
-  margin-bottom: 18px;
-  filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.08));
+.hero-content {
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
 }
 
 .hero-title {
   margin: 0 0 18px;
-  font-size: clamp(40px, 6.2vw, 68px);
+  font-size: clamp(40px, 5.4vw, 64px);
   font-weight: 800;
-  line-height: 1.04;
+  line-height: 1.05;
   letter-spacing: -0.04em;
   color: var(--text);
 }
@@ -393,25 +390,25 @@ a {
 
 .hero-desc {
   margin: 0 0 30px;
-  font-size: clamp(17px, 2vw, 20px);
+  font-size: clamp(17px, 1.8vw, 19.5px);
   font-weight: 400;
-  line-height: 1.5;
+  line-height: 1.55;
   color: var(--text-muted);
-  max-width: 580px;
+  max-width: 540px;
 }
 
 .hero-ctas {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
+  justify-content: flex-start;
   gap: 12px;
-  margin-bottom: 28px;
+  margin-bottom: 26px;
 }
 
 .hero-specs {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
+  justify-content: flex-start;
   align-items: center;
   gap: 10px 14px;
   font-size: 13.5px;
@@ -428,6 +425,36 @@ a {
 .spec-dot {
   color: var(--text-subtle);
   opacity: 0.6;
+}
+
+.hero-mascot-stage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-mascot-glow {
+  position: absolute;
+  width: 340px;
+  height: 340px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(52, 199, 89, 0.16) 0%,
+    rgba(0, 122, 255, 0.06) 48%,
+    transparent 72%
+  );
+  pointer-events: none;
+}
+
+.hero-mascot-large {
+  position: relative;
+  z-index: 2;
+  width: clamp(260px, 34vw, 390px);
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 22px 32px rgba(0, 0, 0, 0.1));
 }
 
 /* =========================================================
@@ -1116,6 +1143,18 @@ a {
    RESPONSIVE
    ========================================================= */
 @media (max-width: 960px) {
+  .hero-split {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .hero-content {
+    text-align: center;
+    align-items: center;
+  }
+  .hero-ctas,
+  .hero-specs {
+    justify-content: center;
+  }
   .bento-grid {
     grid-template-columns: 1fr;
     grid-auto-rows: auto;
