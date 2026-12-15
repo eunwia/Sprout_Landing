@@ -9,31 +9,31 @@ export default function FaqSection() {
     <section className="section" id="faq">
       <div className="container">
         <div className="section-header">
-          <div className="section-badge">🤔 Curious?</div>
+          <div className="section-badge">FAQ</div>
           <h2 className="section-title">Questions Inty gets asked a lot.</h2>
         </div>
 
         <div className="faq-layout">
-          <div className="chunky-card faq-mascot-card">
+          <div className="keynote-card faq-mascot-card">
             <img
               src="/assets/inty_thinking.webp"
               alt="Inty thinking"
               className="anim-float"
               style={{
-                width: 132,
-                height: 132,
-                margin: '0 auto 12px',
+                width: 128,
+                height: 128,
+                margin: '0 auto 14px',
                 objectFit: 'contain',
               }}
             />
-            <h3 style={{ margin: '0 0 6px', fontSize: 19, fontWeight: 900 }}>
+            <h3 style={{ margin: '0 0 8px', fontSize: 19, fontWeight: 700 }}>
               Still wondering if Sprout fits your OJT?
             </h3>
             <p
               style={{
                 margin: 0,
-                fontSize: 14,
-                fontWeight: 700,
+                fontSize: 14.5,
+                lineHeight: 1.55,
                 color: 'var(--text-muted)',
               }}
             >
@@ -46,7 +46,7 @@ export default function FaqSection() {
             {FAQ_ITEMS.map((item, idx) => {
               const isOpen = openIndex === idx;
               return (
-                <div key={item.q} className="chunky-card faq-item">
+                <div key={item.q} className="keynote-card faq-item">
                   <button
                     type="button"
                     className="faq-q"
@@ -55,12 +55,12 @@ export default function FaqSection() {
                   >
                     <span>{item.q}</span>
                     <ChevronDown
-                      size={20}
+                      size={18}
                       style={{
                         flexShrink: 0,
                         transform: isOpen ? 'rotate(180deg)' : 'rotate(0deg)',
                         transition: 'transform 0.2s ease',
-                        color: 'var(--primary)',
+                        color: 'var(--text-muted)',
                       }}
                     />
                   </button>

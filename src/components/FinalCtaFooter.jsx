@@ -1,40 +1,41 @@
-import { Download, ArrowUp } from 'lucide-react';
+import { ArrowUp, Download } from 'lucide-react';
 
 export default function FinalCtaFooter({ onOpenDownload }) {
   return (
     <>
-      <section className="section" style={{ paddingBottom: 32 }}>
+      <section className="section" style={{ paddingBottom: 48 }}>
         <div className="container">
           <div className="cta-banner">
             <div>
               <h2
                 style={{
-                  margin: '0 0 10px',
-                  fontSize: 'clamp(26px, 3.6vw, 38px)',
-                  fontWeight: 900,
-                  lineHeight: 1.15,
+                  margin: '0 0 12px',
+                  fontSize: 'clamp(28px, 3.8vw, 42px)',
+                  fontWeight: 800,
+                  lineHeight: 1.1,
+                  letterSpacing: '-0.035em',
                 }}
               >
                 Ready to grow your OJT journey with Inty?
               </h2>
               <p
                 style={{
-                  margin: '0 0 22px',
-                  fontSize: 16,
-                  fontWeight: 800,
+                  margin: '0 0 26px',
+                  fontSize: 16.5,
+                  lineHeight: 1.55,
                   color: 'var(--text-muted)',
-                  maxWidth: 520,
+                  maxWidth: 500,
                 }}
               >
                 We’re putting on the final finishing touches right now. Check
-                back soon for the official release!
+                back soon for the official Android release.
               </p>
               <button
                 type="button"
-                className="chunky-btn primary"
+                className="keynote-btn primary"
                 onClick={onOpenDownload}
               >
-                <Download size={18} />
+                <Download size={17} />
                 <span>Download Sprout (Coming Soon)</span>
               </button>
             </div>
@@ -43,7 +44,7 @@ export default function FinalCtaFooter({ onOpenDownload }) {
               src="/assets/inty_milestone_achieved.webp"
               alt="Inty celebrating"
               className="anim-celebrate"
-              style={{ width: 150, height: 150, objectFit: 'contain' }}
+              style={{ width: 152, height: 152, objectFit: 'contain' }}
             />
           </div>
         </div>
@@ -63,9 +64,9 @@ export default function FinalCtaFooter({ onOpenDownload }) {
             <img
               src="/assets/sprout_reference.webp"
               alt="Sprout"
-              style={{ width: 26, height: 26 }}
+              style={{ width: 24, height: 24 }}
             />
-            <span>Sprout — Your Playful Offline OJT Companion</span>
+            <span>Sprout — Your Offline OJT Companion</span>
           </div>
           <a
             href="#top"
@@ -73,9 +74,9 @@ export default function FinalCtaFooter({ onOpenDownload }) {
               display: 'inline-flex',
               alignItems: 'center',
               gap: 5,
-              color: 'var(--primary)',
+              color: 'var(--text)',
               fontSize: 13,
-              fontWeight: 900,
+              fontWeight: 600,
             }}
           >
             <ArrowUp size={14} /> Back to top

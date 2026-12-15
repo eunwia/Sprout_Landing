@@ -1,8 +1,8 @@
-import { Download, Moon, Sun } from 'lucide-react';
+import { Moon, Sun } from 'lucide-react';
 
 export default function Navbar({ dark, onToggleTheme, onOpenDownload }) {
   return (
-    <div className="navbar-wrap" id="top">
+    <header className="navbar-wrap" id="top">
       <nav className="navbar" aria-label="Primary Navigation">
         <a href="#top" className="brand">
           <img src="/assets/sprout_reference.webp" alt="Sprout logo" />
@@ -10,7 +10,7 @@ export default function Navbar({ dark, onToggleTheme, onOpenDownload }) {
         </a>
 
         <div className="nav-links">
-          <a href="#features">Why Sprout</a>
+          <a href="#features">Features</a>
           <a href="#snapshots">App Snapshots</a>
           <a href="#inty">Meet Inty</a>
           <a href="#faq">FAQ</a>
@@ -24,19 +24,18 @@ export default function Navbar({ dark, onToggleTheme, onOpenDownload }) {
             aria-label={dark ? 'Switch to light mode' : 'Switch to dark mode'}
             title={dark ? 'Light Mode' : 'Dark Mode'}
           >
-            {dark ? <Sun size={19} /> : <Moon size={19} />}
+            {dark ? <Sun size={17} /> : <Moon size={17} />}
           </button>
 
           <button
             type="button"
-            className="chunky-btn primary sm"
+            className="keynote-btn primary sm"
             onClick={onOpenDownload}
           >
-            <Download size={16} />
-            <span>Download</span>
+            Get Sprout
           </button>
         </div>
       </nav>
-    </div>
+    </header>
   );
 }

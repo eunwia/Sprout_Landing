@@ -1,7 +1,7 @@
 import { useState } from 'react';
-import { Sparkles, X, Heart } from 'lucide-react';
+import { Heart, Sparkles, X } from 'lucide-react';
 
-const CONFETTI_COLORS = ['#58CC02', '#FFC800', '#1CB0F6', '#CE82FF', '#FF4B4B'];
+const CONFETTI_COLORS = ['#34C759', '#F59E0B', '#007AFF', '#AF52DE', '#FF3B30'];
 
 export default function DownloadModal({ open, onClose }) {
   const [cheers, setCheers] = useState(0);
@@ -37,7 +37,7 @@ export default function DownloadModal({ open, onClose }) {
       aria-labelledby="download-modal-title"
     >
       <div
-        className="chunky-card modal-card"
+        className="keynote-card modal-card"
         onClick={(e) => e.stopPropagation()}
       >
         <button
@@ -47,13 +47,13 @@ export default function DownloadModal({ open, onClose }) {
           aria-label="Close modal"
           style={{
             position: 'absolute',
-            top: 14,
-            right: 14,
-            width: 36,
-            height: 36,
+            top: 16,
+            right: 16,
+            width: 34,
+            height: 34,
           }}
         >
-          <X size={18} />
+          <X size={16} />
         </button>
 
         <div
@@ -62,7 +62,7 @@ export default function DownloadModal({ open, onClose }) {
             display: 'inline-flex',
             justifyContent: 'center',
             alignItems: 'center',
-            marginBottom: 10,
+            marginBottom: 12,
           }}
         >
           <img
@@ -73,7 +73,7 @@ export default function DownloadModal({ open, onClose }) {
             }
             alt="Inty polishing Sprout"
             className={cheers > 0 ? 'anim-celebrate' : 'anim-work'}
-            style={{ width: 124, height: 124, objectFit: 'contain' }}
+            style={{ width: 120, height: 120, objectFit: 'contain' }}
           />
           {bursts.map((burst) =>
             burst.pieces.map((p, idx) => (
@@ -91,54 +91,50 @@ export default function DownloadModal({ open, onClose }) {
           )}
         </div>
 
-        <div
-          className="section-badge"
-          style={{ marginBottom: 10 }}
-        >
-          <Sparkles size={14} />
+        <div className="section-badge" style={{ marginBottom: 12 }}>
+          <Sparkles size={13} />
           <span>95% Polish Complete</span>
         </div>
 
         <h3
           id="download-modal-title"
-          style={{ margin: '0 0 8px', fontSize: 23, fontWeight: 900 }}
+          style={{ margin: '0 0 8px', fontSize: 23, fontWeight: 800 }}
         >
-          Inty is still finalizing the details!
+          Inty is finalizing the details.
         </h3>
 
         <p
           style={{
-            margin: '0 0 20px',
+            margin: '0 0 22px',
             fontSize: 14.5,
-            fontWeight: 700,
+            lineHeight: 1.55,
             color: 'var(--text-muted)',
           }}
         >
-          Sprout isn’t publicly deployed just yet while we wrap up a few minor
-          finishing touches. Please come back soon for the finished Android APK
-          release!
+          Sprout isn’t publicly deployed just yet while we wrap up the final
+          touches. Check back soon for the finished Android APK release.
         </p>
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
           <button
             type="button"
-            className="chunky-btn primary"
+            className="keynote-btn primary"
             onClick={handleCheer}
           >
-            <Heart size={17} />
+            <Heart size={16} />
             <span>
               {cheers === 0
-                ? 'Cheer Inty On!'
-                : `Cheered Inty ${cheers} ${cheers === 1 ? 'time' : 'times'}! 🌱`}
+                ? 'Cheer Inty On'
+                : `Cheered Inty ${cheers} ${cheers === 1 ? 'time' : 'times'} 🌱`}
             </span>
           </button>
 
           <button
             type="button"
-            className="chunky-btn outline"
+            className="keynote-btn outline"
             onClick={onClose}
           >
-            Got it, I’ll check back soon!
+            Got it, I’ll check back soon
           </button>
         </div>
       </div>
