@@ -256,18 +256,12 @@ export default function IntyPlayground() {
                   <img
                     src={mode.asset}
                     alt={`Inty ${mode.label}`}
-                    className={`inty-sprite ${
-                      boinging ? 'anim-boing' : mode.animClass
-                    }`}
+                    className={`inty-sprite ${boinging ? 'anim-boing' : ''}`}
                   />
                 </div>
               </div>
 
-              <div
-                className={`inty-shadow ${
-                  mode.roams ? 'anim-shadow-walk' : ''
-                }`}
-              />
+              <div className="inty-shadow" />
             </div>
 
             <div className="stage-hint">

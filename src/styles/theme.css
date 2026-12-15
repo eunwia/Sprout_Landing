@@ -943,17 +943,20 @@ a {
 
 .inty-sprite-wrap {
   position: relative;
-  width: 144px;
+  width: 160px;
   height: 144px;
   display: flex;
-  align-items: center;
+  align-items: flex-end;
   justify-content: center;
 }
 
 .inty-sprite {
-  width: 134px;
-  height: 134px;
+  max-width: 156px;
+  max-height: 138px;
+  width: auto;
+  height: auto;
   object-fit: contain;
+  object-position: bottom center;
   filter: drop-shadow(0 10px 14px rgba(0, 0, 0, 0.1));
   transition: transform 0.2s ease;
 }
