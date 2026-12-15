@@ -55,7 +55,7 @@ export default function Hero({ onOpenDownload }) {
             <img
               src="/assets/inty_working.gif"
               alt="Inty the Sprout working"
-              className="hero-mascot-large anim-float-slow"
+              className="hero-mascot-large"
             />
           </div>
         </div>
