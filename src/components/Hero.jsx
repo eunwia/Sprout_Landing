@@ -6,8 +6,8 @@ export default function Hero({ onOpenDownload }) {
       <div className="container">
         <div className="hero-centered">
           <img
-            src="/assets/inty_stand_still.webp"
-            alt="Inty the Sprout"
+            src="/assets/inty_working.webp"
+            alt="Inty the Sprout working"
             className="hero-mascot-solo anim-float-slow"
           />
 

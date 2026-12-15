@@ -377,8 +377,8 @@ export default function StoryStrip() {
 
             <div className="bento-slider-stage">
               <img
-                src="/assets/inty_stand_still.webp"
-                alt="Inty standing ready"
+                src="/assets/inty_working.webp"
+                alt="Inty ready for shift"
                 className="mascot-peeking-left anim-float-slow"
               />
 
