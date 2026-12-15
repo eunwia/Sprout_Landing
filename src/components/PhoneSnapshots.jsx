@@ -247,7 +247,7 @@ export default function PhoneSnapshots() {
                             clockPhase === 'working'
                               ? '/assets/inty_working.webp'
                               : clockPhase === 'break'
-                                ? '/assets/inty_coffee_break.webp'
+                                ? '/assets/inty_coffee_break.gif'
                                 : '/assets/inty_clock_in.webp'
                           }
                           alt="Inty clock status"
@@ -292,7 +292,7 @@ export default function PhoneSnapshots() {
                             clockPhase === 'working'
                               ? '/assets/inty_working.webp'
                               : clockPhase === 'break'
-                                ? '/assets/inty_coffee_break.webp'
+                                ? '/assets/inty_coffee_break.gif'
                                 : '/assets/inty_clock_in.webp'
                           }
                           alt="Inty pose"
