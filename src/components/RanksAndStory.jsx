@@ -116,7 +116,7 @@ export default function RanksAndStory() {
                       <strong>186.5 h</strong>
                     </div>
                     <img
-                      src="/assets/inty_milestone_achieved.webp"
+                      src="/assets/inty_milestone_achieved.gif"
                       alt=""
                       className="fp-band-mascot"
                     />

@@ -45,7 +45,7 @@ export const INTY_MODES = [
   {
     id: 'notes',
     label: 'Taking Notes',
-    asset: '/assets/inty_taking_notes.webp',
+    asset: '/assets/inty_taking_notes.gif',
     animClass: 'anim-notes',
     roams: false,
     speech:
@@ -59,7 +59,7 @@ export const INTY_MODES = [
   {
     id: 'celebrate',
     label: 'Milestone Party',
-    asset: '/assets/inty_milestone_achieved.webp',
+    asset: '/assets/inty_milestone_achieved.gif',
     animClass: 'anim-celebrate',
     roams: false,
     speech:

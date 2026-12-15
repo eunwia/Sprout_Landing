@@ -41,7 +41,7 @@ export default function FinalCtaFooter({ onOpenDownload }) {
             </div>
 
             <img
-              src="/assets/inty_milestone_achieved.webp"
+              src="/assets/inty_milestone_achieved.gif"
               alt="Inty celebrating"
               className="anim-celebrate"
               style={{ width: 152, height: 152, objectFit: 'contain' }}

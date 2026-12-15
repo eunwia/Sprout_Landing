@@ -254,7 +254,7 @@ export default function StoryStrip() {
               {/* Weekly Hours Balance Micro-Widget with Perched Inty */}
               <div style={{ position: 'relative', paddingTop: 22 }}>
                 <img
-                  src="/assets/inty_milestone_achieved.webp"
+                  src="/assets/inty_milestone_achieved.gif"
                   alt="Inty celebrating progress"
                   className="anim-float"
                   style={{
@@ -458,7 +458,7 @@ export default function StoryStrip() {
 
               <div style={{ position: 'relative', width: '100%' }}>
                 <img
-                  src="/assets/inty_taking_notes.webp"
+                  src="/assets/inty_taking_notes.gif"
                   alt="Inty taking notes"
                   className="mascot-peeking-right anim-float-slow"
                 />
