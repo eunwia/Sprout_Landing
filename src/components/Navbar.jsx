@@ -1,10 +1,15 @@
 import { Moon, Sun } from 'lucide-react';
 
 export default function Navbar({ dark, onToggleTheme, onOpenDownload }) {
+  const scrollToTop = (e) => {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
   return (
-    <header className="navbar-wrap" id="top">
+    <header className="navbar-wrap">
       <nav className="navbar" aria-label="Primary Navigation">
-        <a href="#top" className="brand">
+        <a href="#top" className="brand" onClick={scrollToTop}>
           <img src="/assets/sprout_reference.webp" alt="Sprout logo" />
           <span>Sprout</span>
         </a>

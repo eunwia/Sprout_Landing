@@ -2,7 +2,7 @@ import { Download, HardDrive, Heart, Smartphone, WifiOff } from 'lucide-react';
 
 export default function Hero({ onOpenDownload }) {
   return (
-    <section className="hero">
+    <section className="hero" id="top">
       <div className="container">
         <div className="hero-split">
           <div className="hero-content">
@@ -53,7 +53,7 @@ export default function Hero({ onOpenDownload }) {
 
           <div className="hero-mascot-stage">
             <img
-              src="/assets/inty_working.gif"
+              src="/assets/inty_working.webp"
               alt="Inty the Sprout working"
               className="hero-mascot-large"
             />
