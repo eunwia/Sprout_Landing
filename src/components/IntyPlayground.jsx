@@ -3,7 +3,6 @@ import {
   Briefcase,
   Coffee,
   FileStack,
-  Footprints,
   NotebookPen,
   PartyPopper,
   Sparkles,
@@ -11,7 +10,6 @@ import {
 import { INTY_MODES } from '../data/sproutData';
 
 const MODE_ICONS = {
-  walk: Footprints,
   paperwork: FileStack,
   working: Briefcase,
   coffee: Coffee,
@@ -22,7 +20,7 @@ const MODE_ICONS = {
 const CONFETTI_COLORS = ['#58CC02', '#FFC800', '#1CB0F6', '#CE82FF', '#FF4B4B'];
 
 export default function IntyPlayground() {
-  const [modeId, setModeId] = useState('walk');
+  const [modeId, setModeId] = useState(INTY_MODES[0].id);
   const [posX, setPosX] = useState(50); // percentage 16..84
   const [facingLeft, setFacingLeft] = useState(false);
   const [speech, setSpeech] = useState(INTY_MODES[0].speech);

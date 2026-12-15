@@ -1,20 +1,5 @@
 export const INTY_MODES = [
   {
-    id: 'walk',
-    label: 'Walking',
-    asset: '/assets/inty_stand_still.webp',
-    animClass: 'anim-walk',
-    roams: true,
-    speedMs: 1400,
-    speech:
-      'Tap anywhere on the grass and I will trot right over! One step closer to 300 OJT hours!',
-    pokeLines: [
-      'Boing! Ready to clock in today?',
-      'Hehe! Keep that OJT streak alive!',
-      'Small daily steps grow big careers!',
-    ],
-  },
-  {
     id: 'paperwork',
     label: 'Paperwork Hustle',
     asset: '/assets/inty_paperworks.gif',
