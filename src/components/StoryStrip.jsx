@@ -50,7 +50,7 @@ export default function StoryStrip() {
                 <img
                   src="/assets/inty_clock_in.gif"
                   alt="Inty checking shift timer"
-                  className="mascot-perched anim-float-slow"
+                  className="mascot-perched"
                 />
                 <div className="ui-widget">
                   <div
@@ -256,7 +256,6 @@ export default function StoryStrip() {
                 <img
                   src="/assets/inty_milestone_achieved.gif"
                   alt="Inty celebrating progress"
-                  className="anim-float"
                   style={{
                     position: 'absolute',
                     top: -26,
@@ -379,7 +378,7 @@ export default function StoryStrip() {
               <img
                 src="/assets/inty_working.gif"
                 alt="Inty ready for shift"
-                className="mascot-peeking-left anim-float-slow"
+                className="mascot-peeking-left"
               />
 
               <div className="ui-widget" style={{ padding: '14px 16px' }}>
@@ -460,7 +459,7 @@ export default function StoryStrip() {
                 <img
                   src="/assets/inty_taking_notes.gif"
                   alt="Inty taking notes"
-                  className="mascot-peeking-right anim-float-slow"
+                  className="mascot-peeking-right"
                 />
 
                 <div

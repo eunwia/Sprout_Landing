@@ -67,7 +67,7 @@ export default function RanksAndStory() {
             <img
               src="/assets/inty_searching.gif"
               alt="Inty peeking over the story card"
-              className="founder-perched-mascot anim-float-slow"
+              className="founder-perched-mascot"
             />
 
             <div className="founder-black-copy">
