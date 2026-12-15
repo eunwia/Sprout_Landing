@@ -17,7 +17,6 @@ export default function FaqSection() {
             <img
               src="/assets/inty_thinking.webp"
               alt="Inty thinking"
-              className="anim-float"
               style={{
                 width: 128,
                 height: 128,
