@@ -69,7 +69,7 @@ export default function DownloadModal({ open, onClose }) {
             src={
               cheers > 0
                 ? '/assets/inty_milestone_achieved.webp'
-                : '/assets/inty_working.webp'
+                : '/assets/inty_working.gif'
             }
             alt="Inty polishing Sprout"
             className={cheers > 0 ? 'anim-celebrate' : 'anim-work'}

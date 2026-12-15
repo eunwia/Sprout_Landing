@@ -245,7 +245,7 @@ export default function PhoneSnapshots() {
                         <img
                           src={
                             clockPhase === 'working'
-                              ? '/assets/inty_working.webp'
+                              ? '/assets/inty_working.gif'
                               : clockPhase === 'break'
                                 ? '/assets/inty_coffee_break.webp'
                                 : '/assets/inty_clock_in.webp'
@@ -290,7 +290,7 @@ export default function PhoneSnapshots() {
                         <img
                           src={
                             clockPhase === 'working'
-                              ? '/assets/inty_working.webp'
+                              ? '/assets/inty_working.gif'
                               : clockPhase === 'break'
                                 ? '/assets/inty_coffee_break.webp'
                                 : '/assets/inty_clock_in.webp'

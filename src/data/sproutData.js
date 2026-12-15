@@ -32,7 +32,7 @@ export const INTY_MODES = [
   {
     id: 'working',
     label: 'In the Zone',
-    asset: '/assets/inty_working.webp',
+    asset: '/assets/inty_working.gif',
     animClass: 'anim-work',
     roams: false,
     speech:
