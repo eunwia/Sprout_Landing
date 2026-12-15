@@ -571,7 +571,7 @@ export default function PhoneSnapshots() {
                         }}
                       >
                         <img
-                          src="/assets/inty_paperworks.webp"
+                          src="/assets/inty_paperworks.gif"
                           alt="Inty paperworks"
                           style={{ width: 48, height: 48 }}
                         />

@@ -17,7 +17,7 @@ export const INTY_MODES = [
   {
     id: 'paperwork',
     label: 'Paperwork Hustle',
-    asset: '/assets/inty_paperworks.webp',
+    asset: '/assets/inty_paperworks.gif',
     animClass: 'anim-paperwork',
     roams: true,
     speedMs: 1100,
