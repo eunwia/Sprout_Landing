@@ -107,7 +107,6 @@ export default function PhoneSnapshots() {
     <section className="section" id="snapshots">
       <div className="container">
         <div className="section-header">
-          <div className="section-badge">📱 Interactive App Snapshots</div>
           <h2 className="section-title">Peek inside every screen of Sprout.</h2>
           <p className="section-subtitle">
             Tap any tab on the left — and go ahead, click the buttons inside the

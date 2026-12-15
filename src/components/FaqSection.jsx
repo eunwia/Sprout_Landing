@@ -9,7 +9,6 @@ export default function FaqSection() {
     <section className="section" id="faq">
       <div className="container">
         <div className="section-header">
-          <div className="section-badge">FAQ</div>
           <h2 className="section-title">Questions Inty gets asked a lot.</h2>
         </div>
 

@@ -8,7 +8,6 @@ export default function RanksAndStory() {
     <section className="section">
       <div className="container">
         <div className="section-header">
-          <div className="section-badge">Grow As You Go</div>
           <h2 className="section-title">Level up from Seedling to Tree.</h2>
           <p className="section-subtitle">
             Every clocked hour, daily reflection, and approved document earns XP
@@ -71,17 +70,6 @@ export default function RanksAndStory() {
             style={{ width: 118, height: 118, objectFit: 'contain' }}
           />
           <div>
-            <div
-              style={{
-                fontSize: 12,
-                fontWeight: 700,
-                color: 'var(--primary)',
-                letterSpacing: '0.06em',
-                marginBottom: 8,
-              }}
-            >
-              WHY WE BUILT SPROUT
-            </div>
             <h3
               style={{
                 margin: '0 0 10px',

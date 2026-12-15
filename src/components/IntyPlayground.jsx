@@ -102,10 +102,6 @@ export default function IntyPlayground() {
     <section className="section" id="inty">
       <div className="container">
         <div className="section-header">
-          <div className="section-badge">
-            <Sparkles size={15} />
-            <span>Meet Inty the Sprout</span>
-          </div>
           <h2 className="section-title">
             Your tiny green cheerleader, always in motion.
           </h2>

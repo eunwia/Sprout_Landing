@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Heart, Sparkles, X } from 'lucide-react';
+import { Heart, X } from 'lucide-react';
 
 const CONFETTI_COLORS = ['#34C759', '#F59E0B', '#007AFF', '#AF52DE', '#FF3B30'];
 
@@ -89,11 +89,6 @@ export default function DownloadModal({ open, onClose }) {
               />
             )),
           )}
-        </div>
-
-        <div className="section-badge" style={{ marginBottom: 12 }}>
-          <Sparkles size={13} />
-          <span>95% Polish Complete</span>
         </div>
 
         <h3
