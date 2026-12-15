@@ -31,7 +31,7 @@ export const INTY_MODES = [
   {
     id: 'coffee',
     label: 'Coffee Break',
-    asset: '/assets/inty_coffee_break.gif',
+    asset: '/assets/inty_coffee_break.gif?v=2',
     animClass: 'anim-coffee',
     roams: false,
     speech:

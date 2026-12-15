@@ -31,6 +31,14 @@ export default function IntyPlayground() {
 
   const mode = INTY_MODES.find((m) => m.id === modeId) ?? INTY_MODES[0];
 
+  // Preload all mode GIFs so switching modes is instant on production
+  useEffect(() => {
+    INTY_MODES.forEach((m) => {
+      const img = new Image();
+      img.src = m.asset;
+    });
+  }, []);
+
   // Auto-roaming for Walking and Paperwork Hustle modes
   useEffect(() => {
     if (!mode.roams) {
@@ -252,6 +260,7 @@ export default function IntyPlayground() {
                   }}
                 >
                   <img
+                    key={mode.id}
                     src={mode.asset}
                     alt={`Inty ${mode.label}`}
                     className={`inty-sprite ${boinging ? 'anim-boing' : ''}`}
